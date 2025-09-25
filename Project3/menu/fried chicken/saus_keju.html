@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- link cdn tailwindcss -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- link cdn icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- link font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- link css -->
+    <link rel="stylesheet" href="/style.css" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            screens: {
+              xs: "375px", // Menambahkan breakpoint 'xs'
+              sm: "640px",
+              md: "768px",
+              lg: "1024px",
+            },
+          },
+        },
+      };
+    </script>
+
+    <title>Fried Chicken Saus Keju</title>
+  </head>
+  <body>
+    <div
+      class="bg-neutral-100 flex h-screen xs:h-auto lg:h-auto sm:h-auto md:h-auto bg-[url('/img/bg-nav.jpg')] bg-cover text-white relative after:absolute after:inset-0 after:bg-black/30 z-0"
+    >
+      <div class="space-y-6 m-10 pl-5 relative z-10">
+        <h1
+          class="parisienne text-center font-bold text-4xl text-orange-500 drop-shadow mt-10"
+        >
+          Fried Chicken Saus Keju
+        </h1>
+        <p class="">
+          Perpaduan antara gurihnya ayam goreng yang dibumbui, manis dari saus
+          keju, dan asin dari saus, menciptakan perpaduan rasa yang lebih
+          kompleks.
+        </p>
+        <p class="">
+          Rasakan kenikmatan ikonik dari Fried Chicken Saus Keju. Setiap gigitan
+          adalah perpaduan gurih yang tak tertandingi.
+        </p>
+        <div class="flex space-x-6">
+          <p class="text-sm">
+            Rating
+            <span class="text-yellow-500"
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star-half-stroke"></i
+            ></span>
+          </p>
+          <p class="text-sm">10K+Terjual</p>
+        </div>
+
+        <button
+          class="p-2 rounded-full font-semibold text-white bg-orange-500 hover:bg-orange-600"
+        >
+          <a href="">Coba Sekarang !</a>
+        </button>
+
+        <div class="">
+          <a href="#"><i class="fa-brands fa-facebook-f p-2"></i></a>
+          <a href="https://www.instagram.com/i.winn___/"
+            ><i class="fa-brands fa-instagram p-2"></i
+          ></a>
+          <a href="#"><i class="fa-brands fa-telegram p-2"></i></a>
+          <a href="https://www.tiktok.com/@a_strangerrr___"
+            ><i class="fa-brands fa-tiktok p-2"></i
+          ></a>
+        </div>
+      </div>
+
+      <div
+        class="bg-transparent max-w-xl h-1/2 my-[98px] mr-20 relative z-10 drop-shadow"
+      >
+        <img
+          src="/img/fried_chicken5.jpg"
+          alt=""
+          class="xs:hidden lg:flex md:flex sm:flex rounded-lg shadow-lg drop-shadow-lg"
+        />
+      </div>
+    </div>
+  </body>
+</html>

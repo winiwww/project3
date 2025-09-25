@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- link cdn tailwindcss -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- link cdn icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- link font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- link css -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            screens: {
+              xs: "375px", // Menambahkan breakpoint 'xs'
+              sm: "640px",
+              md: "768px",
+              lg: "1024px",
+            },
+          },
+        },
+      };
+    </script>
+
+    <title>Burger Web</title>
+  </head>
+  <body class="bg-zinc-100">
+    <section id="beranda">
+      <header
+        class="bg-transparent text-white p-2 shadow-lg fixed w-full z-20 backdrop-blur"
+      >
+        <div class="container mx-auto flex justify-between items-center">
+          <a href="">
+            <img
+              src="./img/logo-burger2.png"
+              class="size-20 backdrop-blur-sm bg-white/50 rounded-full shadow-md shadow-gray-500 xs:size-12 m-2 lg:ml-10 xs:ml-2"
+              alt=""
+            />
+          </a>
+
+          <nav
+            id="navbar-menu"
+            class="hidden sm:flex sm:items-center sm:space-x-6 md:space-x-8 lg:space-x-10 font-semibold mx-auto"
+          >
+            <a
+              href="#beranda"
+              class="relative nav-link after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-1/2 after:h-0.5 after:bg-white hover:after:w-full hover:after:duration-100"
+            >
+              Beranda
+            </a>
+            <a
+              href="#produk"
+              class="relative nav-link after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-1/2 after:h-0.5 after:bg-white hover:after:w-full hover:after:duration-100"
+            >
+              Produk
+            </a>
+            <a
+              href="#tentang"
+              class="relative nav-link after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-1/2 after:h-0.5 after:bg-white hover:after:w-full hover:after:duration-100"
+            >
+              Tentang
+            </a>
+            <a
+              href="#kontak"
+              class="relative nav-link after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-1/2 after:h-0.5 after:bg-white hover:after:w-full hover:after:duration-100"
+            >
+              Kontak
+            </a>
+          </nav>
+
+          <div class="space-x-4">
+            <button class="">
+              <a href=""><i class="fa-solid fa-magnifying-glass"></i> </a>
+            </button>
+
+            <button id="hamburger-button" class="text-white focus:outline-none">
+              <i class="fa-solid fa-bars sm:hidden"></i>
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="mobile-menu"
+          class="hidden sm:hidden bg-gray-200 mt-4 py-2 text-black"
+        >
+          <a
+            href="#beranda"
+            class="block px-4 py-2 hover:bg-gray-600 hover:text-white"
+            >Beranda</a
+          >
+          <a
+            href="#produk"
+            class="block px-4 py-2 hover:bg-gray-600 hover:text-white"
+            >Produk</a
+          >
+          <a
+            href="#tentang"
+            class="block px-4 py-2 hover:bg-gray-600 hover:text-white"
+            >Tentang</a
+          >
+          <a
+            href="#kontak"
+            class="block px-4 py-2 hover:bg-gray-600 hover:text-white"
+            >Kontak</a
+          >
+        </div>
+      </header>
+
+      <div
+        class="bg-[url('../img/bg-3.jpg')] bg-cover bg-center bg-no-repeat h-screen flex items-center justify-between relative after:absolute after:inset-0 after:bg-black/1 z-0"
+      >
+        <div class="flex m-10">
+          <div class="relative z-10 drop-shadow-md space-y-6 w-full">
+            <h1
+              class="font-bold text-orange-500 xs:text-4xl sm:text-5xl md:text-6xl lg:text-7xl mt-10 sofia"
+            >
+              Burger King Extra Big
+            </h1>
+
+            <span
+              class="font-bold before:block before:absolute before:-inset-1 before:-skew-y-2 before:bg-orange-500 relative inline-block xs:text-xl sm:text-3xl md:text-4xl lg:text-6xl"
+            >
+              <span class="relative text-white sofia">Spesial </span>
+            </span>
+
+            <h2
+              class="font-semibold text-yellow-500 text-3xl xs:text-sm sm:text-lg md:text-xl lg:text-2xl"
+            >
+              Rasa Bintang 5
+            </h2>
+
+            <p class="text-white xs:text-xs sm:text-sm md:text-lg">
+              Rasakan nikmat puasnya Burger King Spesial dengan sensasi gurih
+              dan mengenyangkan hanya disini...
+            </p>
+
+            <button
+              class="text-orange-400 hover:bg-orange-500 hover:text-white p-2 rounded-lg"
+            >
+              <a href="">Order Now</a>
+            </button>
+
+            <button
+              class="text-orange-400 hover:bg-orange-500 hover:text-white p-2 rounded-lg"
+            >
+              <a href="#produk">View Menu</a>
+            </button>
+          </div>
+
+          <div class="drop-shadow drop-shadow-lg mx-auto">
+            <img
+              src="./img/bg-nav1.png"
+              alt=""
+              class="drop-shadow drop-shadow-black xs:hidden sm:flex md:flex lg:flex"
+            />
+          </div>
+
+          <div class="absolute inset-x-0 bottom-0 h-10">
+            <div
+              class="w-full h-full bg-gradient-to-t from-black to-transparent drop-shadow-lg"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="produk"
+      class="bg-[url('./img/bg-menu5.jpg')] h-screen relative"
+    >
+      <div class="absolute inset-x-0 top-0 h-10">
+        <div
+          class="w-full h-full bg-gradient-to-b from-black to-transparent drop-shadow-lg"
+        ></div>
+      </div>
+
+      <div class="pt-20">
+        <div class="z-10 text-center">
+          <h1
+            class="font-bold text-4xl text-orange-500 xs:text-2xl sm:text-2xl md:text-3xl lg:4xl sofia"
+          >
+            Menu Spesial
+          </h1>
+        </div>
+
+        <div class="space-x-4 font-semibold mt-6 text-center xs:flex-shrink-0">
+          <button
+            class="h-10 w-32 text-yellow-500 hover:bg-red-500 p-2 hover:text-yellow-300 rounded-full hover:shadow-md active:bg-red-600"
+          >
+            <a href="./menu/burger.html#menu" class="">Burger</a>
+          </button>
+          <button
+            class="h-10 w-32 text-yellow-500 hover:bg-red-500 p-2 hover:text-yellow-300 rounded-full hover:shadow-md"
+          >
+            <a href="./menu/pizza.html#menu" class="">Pizza</a>
+          </button>
+          <button
+            class="h-10 w-32 text-yellow-500 hover:bg-red-500 p-2 hover:text-yellow-300 rounded-full hover:shadow-md"
+          >
+            <a href="" class="">Fried Chicken</a>
+          </button>
+          <button
+            class="h-10 w-32 text-yellow-500 hover:bg-red-500 p-2 hover:text-yellow-300 rounded-full hover:shadow-md"
+          >
+            <a href="" class="">Spageti</a>
+          </button>
+          <button
+            class="h-10 w-32 text-yellow-500 hover:bg-red-500 p-2 hover:text-yellow-300 rounded-full hover:shadow-md"
+          >
+            <a href="" class="">Potato</a>
+          </button>
+        </div>
+
+        <div
+          class="relative w-full lg:max-w-5xl md:max-w-3xl sm:max-w-2xl xs:max-w-sm mx-auto overflow-hidden"
+        >
+          <button
+            id="prev-btn"
+            class="absolute left-0 z-10 p-2 text-white transform -translate-y-1/2 bg-gray-800 rounded-full top-1/2 focus:outline-none"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15 19l-7-7 7-7"
+              ></path>
+            </svg>
+          </button>
+
+          <div
+            id="scroll-container"
+            class="flex p-4 overflow-hidden space-x-4 scroll-smooth snap-x"
+          >
+            <div
+              class="flex-shrink-0 w-64 p-8 rounded-lg snap-start bg-white/30 hover:bg-white/50 shadow border backdrop-blur-sm text-center"
+            >
+              <a href="./menu/burger/classic_burger.html"
+                ><img
+                  src="./img/b1.jpg"
+                  alt=""
+                  class="rounded-md shadow h-[250px]"
+                />
+                <p class="text-white font-semibold mt-2">
+                  Classic Cheeseburger
+                </p>
+                <p class="text-yellow-500">Rp 50.000</p></a
+              >
+            </div>
+
+            <div
+              class="flex-shrink-0 w-64 p-8 rounded-lg snap-start bg-white/30 hover:bg-white/50 shadow border backdrop-blur-sm text-center"
+            >
+              <a href="/menu/burger/bacon_burger.html">
+                <img src="./img/4.jpg" alt="" class="rounded-md shadow" />
+                <p class="text-white font-semibold mt-2">Bacon Burger</p>
+                <p class="text-yellow-500">Rp 50.000</p>
+              </a>
+            </div>
+
+            <div
+              class="flex-shrink-0 w-64 p-8 rounded-lg snap-start bg-white/30 hover:bg-white/50 shadow border backdrop-blur-sm text-center"
+            >
+              <a href="./menu/burger/mushroom_swiss_burger.html">
+                <img
+                  src="./img/b2.jpg"
+                  alt=""
+                  class="rounded-md shadow h-[250px]"
+                />
+                <p class="text-white font-semibold mt-2">
+                  Mushroom Swiss Burger
+                </p>
+                <p class="text-yellow-500">Rp 50.000</p>
+              </a>
+            </div>
+
+            <div
+              class="flex-shrink-0 w-64 p-8 rounded-lg snap-start bg-white/30 hover:bg-white/50 shadow border backdrop-blur-sm text-center"
+            >
+              <a href="./menu/burger/veggie_burger.html">
+                <img
+                  src="./img/b3.jpg"
+                  alt=""
+                  class="rounded-md shadow h-[250px] w-full"
+                />
+                <p class="text-white font-semibold mt-2">Veggie Burger</p>
+                <p class="text-yellow-500">Rp 50.000</p>
+              </a>
+            </div>
+
+            <div
+              class="flex-shrink-0 w-64 p-8 rounded-lg snap-start bg-white/30 hover:bg-white/50 shadow border backdrop-blur-sm text-center"
+            >
+              <a href="./menu/burger/spicy_burger.html"
+                ><img src="./img/b4.jpg" alt="" class="rounded-md shadow" />
+                <p class="text-white font-semibold mt-2">Spicy Burger</p>
+                <p class="text-yellow-500">Rp 50.000</p>
+              </a>
+            </div>
+
+            <div
+              class="flex-shrink-0 w-64 p-8 rounded-lg snap-start bg-white/30 hover:bg-white/50 shadow border backdrop-blur-sm text-center"
+            >
+              <a href="./menu/burger/bbq_burger.html"
+                ><img
+                  src="./img/b6.jpg"
+                  alt=""
+                  class="rounded-md shadow h-[250px] w-full"
+                />
+                <p class="text-white font-semibold mt-2">BBQ Burger</p>
+                <p class="text-yellow-500">Rp 50.000</p>
+              </a>
+            </div>
+
+            <div
+              class="flex-shrink-0 w-64 p-8 rounded-lg snap-start bg-white/30 hover:bg-white/50 shadow border backdrop-blur-sm text-center"
+            >
+              <a href="./menu/burger/chicken_burger.html"
+                ><img
+                  src="./img/b5.jpg"
+                  alt=""
+                  class="rounded-md shadow h-[250px] w-full"
+                />
+                <p class="text-white font-semibold mt-2">Chicken Burger</p>
+                <p class="text-yellow-500">Rp 50.000</p>
+              </a>
+            </div>
+
+            <div
+              class="flex-shrink-0 w-64 p-8 rounded-lg snap-start bg-white/30 hover:bg-white/50 shadow border backdrop-blur-sm text-center"
+            >
+              <a href="./menu/burger/triple_burger.html"
+                ><img src="./img/b7.jpg" alt="" class="rounded-md shadow" />
+                <p class="text-white font-semibold mt-2">Triple Burger</p>
+                <p class="text-yellow-500">Rp 50.000</p>
+              </a>
+            </div>
+          </div>
+
+          <button
+            id="next-btn"
+            class="absolute right-0 z-10 p-2 text-white transform -translate-y-1/2 bg-gray-800 rounded-full top-1/2 focus:outline-none"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="absolute inset-x-0 bottom-0 h-10">
+        <div
+          class="w-full h-full bg-gradient-to-t from-black to-transparent drop-shadow-lg"
+        ></div>
+      </div>
+    </section>
+
+    <section id="tentang" class="relative">
+      <div class="absolute inset-x-0 top-0 h-10">
+        <div
+          class="w-full h-full bg-gradient-to-b from-black to-transparent drop-shadow-lg"
+        ></div>
+      </div>
+      <div class="flex bg-amber-100">
+        <div
+          class="w-1/2 h-screen bg-[url('./img/bg-about.jpg')] bg-cover bg-center xs:hidden sm:flex sm:"
+        ></div>
+
+        <div class="w-1/2 p-8 pt-20 xs:w-full xs:mb-10 sm:w-1/2">
+          <h1
+            class="text-4xl text-orange-500 font-bold xs:text-center xs:text-2xl sm:text-2xl md:text-3xl lg:4xl parisienne"
+          >
+            Tentang Kami
+          </h1>
+
+          <div class="space-y-2 mt-4">
+            <p>
+              Selamat datang di Burger King Spesial! Kami bukan sekadar tempat
+              makan, kami adalah rumah bagi para pencinta hidangan lezat dan
+              inovatif. Sejak kami berdiri pada tahun 1998, impian kami
+              sederhana: menyajikan hidangan yang tidak hanya mengenyangkan,
+              tetapi juga memberikan pengalaman tak terlupakan bagi setiap
+              pelanggan.
+            </p>
+
+            <p>
+              Setiap hidangan yang kami sajikan dibuat dengan penuh dedikasi.
+              Kami berkomitmen untuk menggunakan bahan-bahan segar dan
+              berkualitas tinggi dari petani lokal. Kami tidak menggunakan bahan
+              pengawet atau pewarna buatan—hanya kebaikan alami untuk Anda. Visi
+              kami adalah menghadirkan makanan yang sehat, lezat, dan ramah di
+              kantong, tanpa harus mengorbankan kualitas.
+            </p>
+            <p>
+              Kami tunggu kedatangan Anda untuk menikmati hidangan istimewa
+              kami. Rasakan sendiri perbedaannya!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute inset-x-0 bottom-0 h-10">
+        <div
+          class="w-full h-full bg-gradient-to-t from-black to-transparent drop-shadow-lg"
+        ></div>
+      </div>
+    </section>
+
+    <section id="kontak" class="bg-neutral-900 relative h-auto">
+      <div class="absolute inset-x-0 top-0 h-10">
+        <div
+          class="w-full h-full bg-gradient-to-b from-black to-transparent drop-shadow-lg"
+        ></div>
+      </div>
+
+      <h1
+        class="font-bold text-center text-4xl text-orange-500 mb-10 pt-20 xs:text-2xl sm:text-2xl md:text-3xl lg:4xl sofia"
+      >
+        Kontak Kami
+      </h1>
+      <div
+        class="flex justify-evenly font-semibold text-white xs:flex-col xs:text-center"
+      >
+        <div
+          class="lg:flex lg:justify-evenly md:flex md:justify-evenly sm:flex sm:justify-evenly"
+        >
+          <div class="space-y-8">
+            <h1 class="text-xl text-center xs:text-lg">Kontak</h1>
+            <div class="flex flex-col space-y-8">
+              <i class="fa-solid fa-location-dot"
+                ><span class="font-serif ml-4 xs:text-sm"
+                  >Montong Gading</span
+                ></i
+              >
+
+              <i class="fa-solid fa-phone"
+                ><span class="font-mono ml-4 xs:text-sm"
+                  >+6287751362853</span
+                ></i
+              >
+            </div>
+          </div>
+
+          <div class="space-y-8 text-center xs:mt-10 lg:mt-0 md:mt-0 sm:mt-0">
+            <h1 class="text-xl xs:text-lg">Reservasi Online</h1>
+            <button class="border rounded-full p-1 hover:bg-orange-500">
+              <a href=""
+                ><i class="fa-solid fa-cart-shopping xs:text-sm"></i> Booking
+                Online</a
+              >
+            </button>
+          </div>
+
+          <div class="space-y-8 text-center xs:mt-10 lg:mt-0 md:mt-0 sm:mt-0">
+            <h1 class="text-xl xs:text-lg">Jam Buka</h1>
+            <i class="fa-solid fa-clock-rotate-left text-3xl xs:text-xl"></i>
+            <p class="xs:text-sm">08:30 - 22:00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-white text-center mt-80 mb-2">
+        <h1>Follow My Social Media</h1>
+        <a href="#"><i class="fa-brands fa-facebook-f p-2"></i></a>
+        <a href="https://www.instagram.com/i.winn___/"
+          ><i class="fa-brands fa-instagram p-2"></i
+        ></a>
+        <a href="#"><i class="fa-brands fa-telegram p-2"></i></a>
+        <a href="https://www.tiktok.com/@a_strangerrr___"
+          ><i class="fa-brands fa-tiktok p-2"></i
+        ></a>
+      </div>
+
+      <hr />
+
+      <footer class="text-center text-white p-2">&copy;copyright 2025</footer>
+    </section>
+
+    <script>
+      const hamburgerButton = document.getElementById("hamburger-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      hamburgerButton.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+
+    <script>
+      const prevBtn = document.getElementById("prev-btn");
+      const nextBtn = document.getElementById("next-btn");
+      const scrollContainer = document.getElementById("scroll-container");
+
+      const scrollAmount = 256 + 16; // Lebar item (256px) + jarak (16px)
+
+      nextBtn.addEventListener("click", () => {
+        scrollContainer.scrollBy({
+          left: scrollAmount,
+          behavior: "smooth",
+        });
+      });
+
+      prevBtn.addEventListener("click", () => {
+        scrollContainer.scrollBy({
+          left: -scrollAmount,
+          behavior: "smooth",
+        });
+      });
+    </script>
+  </body>
+</html>

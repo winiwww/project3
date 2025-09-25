@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2e9gLw2qTj/N0F6XGxf9DqC/8R1qL8F/Lp2Hl1A2K8fFfG2/8tG1S1N1W1Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Document</title>
+  </head>
+  <body class="bg-white">
+    <h1>hi</h1>
+    <div class="flex items-center space-x-1 text-yellow-400">
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis
+        voluptas, hic asperiores, quia ex nisi soluta accusamus corporis ipsum
+        itaque iure officiis? Ipsum illum iste consequuntur voluptatum animi
+        nisi quasi.
+      </p>
+      <i class="fa-solid fa-star text-sm"
+        >Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut alias
+        tenetur ex dolorem. Numquam pariatur perspiciatis libero atque, ullam
+        tempora voluptate ut sequi iusto architecto laboriosam? Obcaecati,
+        aliquam maxime! Doloribus.</i
+      >
+      <i class="fa-solid fa-star text-base"
+        >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque
+        nesciunt deleniti ullam rerum nisi, voluptate ipsa deserunt earum sunt
+        ipsum, soluta est labore magni minus in, aperiam excepturi? Ipsum,
+        consequuntur?</i
+      >
+      <i class="fa-solid fa-star text-lg"></i>
+    </div>
+
+    <i class="fa-solid fa-star"></i>
+
+    <blockquote
+      class="text-2xl font-semibold italic text-center text-slate-900"
+    >
+      When you look
+      <span
+        class="before:block before:absolute before:-inset-1 before:-skew-y-3 before:bg-pink-500 relative inline-block"
+      >
+        <span class="relative text-white">annoyed</span>
+      </span>
+      all the time, people think that you're busy.
+    </blockquote>
+    <br />
+
+    <div class="relative w-full max-w-2xl mx-auto overflow-hidden">
+      <button
+        id="prev-btn"
+        class="absolute left-0 z-10 p-2 text-white transform -translate-y-1/2 bg-gray-800 rounded-full top-1/2 focus:outline-none"
+      >
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M15 19l-7-7 7-7"
+          ></path>
+        </svg>
+      </button>
+
+      <div
+        id="scroll-container"
+        class="flex p-4 overflow-hidden space-x-4 scroll-smooth snap-x"
+      >
+        <div class="bg-[url(./img/2.jpg)] bg-cover">
+          <div
+            class="flex-shrink-0 w-64 p-8 rounded-lg snap-start backdrop-blur-sm"
+          >
+            <img src="./img/1.png" alt="" class="" />
+          </div>
+        </div>
+        <div
+          class="flex-shrink-0 w-64 p-8 bg-green-500 rounded-lg snap-start bg-[url('./img/bg-nav.jpg')] bg-cover backdrop-blur bg-white/50"
+        >
+          <img src="./img/1.png" alt="" />
+        </div>
+        <div class="flex-shrink-0 w-64 p-8 bg-red-500 rounded-lg snap-start">
+          Item 3
+        </div>
+        <div class="flex-shrink-0 w-64 p-8 bg-yellow-500 rounded-lg snap-start">
+          Item 4
+        </div>
+        <div class="flex-shrink-0 w-64 p-8 bg-purple-500 rounded-lg snap-start">
+          Item 5
+        </div>
+      </div>
+
+      <button
+        id="next-btn"
+        class="absolute right-0 z-10 p-2 text-white transform -translate-y-1/2 bg-gray-800 rounded-full top-1/2 focus:outline-none"
+      >
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M9 5l7 7-7 7"
+          ></path>
+        </svg>
+      </button>
+    </div>
+
+    <div
+      class="relative w-full h-96 bg-cover bg-center rounded-lg"
+      style="background-image: url('https://picsum.photos/1920/1080?random=1')"
+    >
+      <div class="absolute inset-0 flex items-center justify-center p-6">
+        <div
+          class="p-8 rounded-lg shadow-xl backdrop-blur-md bg-white/30 border border-white/50"
+        >
+          <h1 class="text-3xl font-bold text-white mb-2">
+            Latar Belakang Buram
+          </h1>
+          <p class="text-white text-center">
+            Teks ini terlihat jelas di atas latar belakang yang buram.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="relative h-96 w-full bg-cover bg-center"
+      style="background-image: url('https://picsum.photos/1920/1080')"
+    >
+      <div
+        class="absolute inset-0 flex items-center justify-center backdrop-blur-md bg-black/20"
+      >
+        <h1 class="text-white text-3xl font-bold">Latar Belakang Buram</h1>
+      </div>
+    </div>
+
+    <div class="bg-[url('./img/bg-1.jpg')] h-screen bg-cover bg-center">
+      <h1>winiwww</h1>
+    </div>
+
+    <div class="relative h-96">
+      <div
+        class="absolute inset-0 z-0 bg-[url('./img/bg-2.jpg')] bg-cover bg-center filter blur-sm"
+      ></div>
+
+      <div
+        class="relative z-10 flex h-full items-center justify-center bg-black bg-opacity-30 p-4"
+      >
+        <h1 class="text-white text-3xl font-bold text-center">
+          Teks Saya tidak ikut blur
+        </h1>
+      </div>
+    </div>
+
+    <div class="h-96"></div>
+
+    <!-- <div class="relative w-full max-w-2xl mx-auto overflow-hidden">
+      <button
+        id="prev-btn"
+        class="absolute bg-gray-800 z-10 rounded-full p-2 text-white left-0 transform -translate-y-1/2 top-1/2 overflow-hidden focus:outline-none"
+      >
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M15 19l-7-7 7-7"
+          ></path>
+        </svg>
+      </button>
+
+      <div
+        id="scroll-container"
+        class="flex space-x-4 overflow-hidden scroll-smooth snap-x"
+      >
+        <div class="flex-shrink-0 w-64 bg-blue-500 p-8 rounded-lg snap-start">
+          Item 1
+        </div>
+        <div class="flex-shrink-0 w-64 bg-blue-500 p-8 rounded-lg snap-start">
+          Item 2
+        </div>
+        <div class="flex-shrink-0 w-64 bg-blue-500 p-8 rounded-lg snap-start">
+          Item 3
+        </div>
+        <div class="flex-shrink-0 w-64 bg-blue-500 p-8 rounded-lg snap-start">
+          Item 4
+        </div>
+        <div class="flex-shrink-0 w-64 bg-blue-500 p-8 rounded-lg snap-start">
+          Item 5
+        </div>
+      </div>
+
+      <button
+        id="next-btn"
+        class="absolute right-0 z-10 p-2 text-white transform -translate-y-1/2 bg-gray-800 rounded-full top-1/2 focus:outline-none"
+      >
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M9 5l7 7-7 7"
+          ></path>
+        </svg>
+      </button>
+    </div> -->
+
+    <script>
+      const prevBtn = document.getElementById("prev-btn");
+      const nextBtn = document.getElementById("next-btn");
+      const scrollContainer = document.getElementById("scroll-container");
+
+      const scrollAmount = 256 + 16; // Lebar item (256px) + jarak (16px)
+
+      nextBtn.addEventListener("click", () => {
+        scrollContainer.scrollBy({
+          left: scrollAmount,
+          behavior: "smooth",
+        });
+      });
+
+      prevBtn.addEventListener("click", () => {
+        scrollContainer.scrollBy({
+          left: -scrollAmount,
+          behavior: "smooth",
+        });
+      });
+    </script>
+  </body>
+</html>
